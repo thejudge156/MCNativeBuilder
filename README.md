@@ -1,3 +1,7 @@
+### THIS REPOSITORY IS OBSOLETE, SEE ![THIS](https://github.com/MCNative-Team) ORG INSTEAD INSTEAD
+
+
+
 ![banner](https://github.com/thejudge156/MCNativeBuilder/blob/refactor/MCNativeBanner.png)
 
 # MCNativeBuilder
